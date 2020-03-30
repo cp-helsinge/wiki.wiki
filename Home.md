@@ -21,6 +21,8 @@ Read the RGB color values and write it as (R,G,B)
 # Animation
 
 [Toturial videos on animation with piskelapp](https://www.youtube.com/results?search_query=How+to+Create+Pixel+Art+and+Animations+with+Piskel+Tutorial+)
+
+[Convert a gif animation to a sprite map](https://ezgif.com/gif-to-sprite)
 ***
 # Sound
 
