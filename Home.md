@@ -3,9 +3,10 @@
 
 [[dokumentation]] for game-Frame
 
+https://guides.github.com/activities/hello-world
 
 ***
-# [Color](https://guides.github.com/activities/hello-world)
+# Color
 Colors are in RGB format. (Red, Green, Blue) Each with a value from 0 to 255 (bright) Ex. Purple = (127,0,127)
 
 * Use an on-line color picker to find just the right color: [htmlcolorcodes.com](https://htmlcolorcodes.com/)
