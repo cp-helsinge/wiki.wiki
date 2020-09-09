@@ -2,6 +2,7 @@
 
 ***
 # Python
+### Windows:
 Hent Python3 (3.7!) fra: [www.python.org](https://www.python.org/ftp/python/3.7.6/python-3.7.6-amd64.exe)
 Version 3.7.6 - 64-bit 
 
@@ -11,19 +12,38 @@ Under installation vær sikker på at vælge:
 * Disable Path Length
 (for ikke at få fejl ved lange bibilioteks mapper/undermapper)
 
+#### Linux (Debaian):
+I terminal:
+
+    sudo apt install python3 python3-pip python3-pygame
+
 # Git
+### Windows:
 Download Git fra: [https://git-scm.com/download/win](https://github.com/git-for-windows/git/releases/download/v2.25.0.windows.1/Git-2.25.0-64-bit.exe) 
 
 Under installation for Husk at sætte flueben ved PATH hvis ikke det allerede er det.
 
 Genstart computeren pga PATH ændring
 
-# VSCode
+#### Linux (Debaian):
+I terminal:
 
+    sudo apt install git
+
+# VSCode
+### Windows:
 Hent og installer vscode fra: https://aka.ms/win32-x64-user-stable
 * Vælg alle flueben under installationen. (åben fra bibliotek m.m.)
 
 Genstart computeren endnu engang efter installattionen.
+
+#### Linux (Debaian)
+Installer visual studio code, med software installer
+Start vsc
+[ctrl] + P + ext install ms-python.python
+
+
+
 
 
 ***
