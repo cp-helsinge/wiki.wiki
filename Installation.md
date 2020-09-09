@@ -39,7 +39,9 @@ Genstart computeren endnu engang efter installattionen.
 
 #### Linux (Debaian)
 Installer visual studio code, fra software installer
+
 Start visual studio code
+
 tryk [ctrl] + P og indsæt teksten:  ext install ms-python.python
 
 
