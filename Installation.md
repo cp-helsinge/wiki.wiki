@@ -16,6 +16,7 @@ Under installation vær sikker på at vælge:
 I terminal:
 
     sudo apt install python3 python3-pip python3-pygame python3-pyqt5 python3-tk
+    pip3 install screeninfo
 
 # Git
 ### Windows:
@@ -43,6 +44,8 @@ Installer visual studio code, fra software installer
 Start visual studio code
 
 tryk [ctrl] + P og indsæt teksten:  ext install ms-python.python
+
+Luk VSC og genstart den.
 
 
 
@@ -76,9 +79,11 @@ I terminal vinduet skrives følgende kommando:
 Lav en ny mappe på skrivebord kaldet ”py”
 (højreklik → ny → mappe)
 
-* Start commandoprompt (win tast → skriv ”cmd” → tryk ”enter”)
-* c:\users\Brugernavn>"cd Desktop"
-* c:\users\Brugernavn>"cd py"
-* c:\users\Brugernavn>"git clone https://github.com/cp-helsinge/Base1.git"
+I VSCode, åben mappen "py"
+Åben et terminal vindue, [terminal] -> [new termianl]
+Skriv: 
+
+    git clone https://github.com/cp-helsinge/2020-2.git"
+    git clone https://github.com/cp-helsinge/2020-2-2.git"
 
 Luk vinduet, åben mappen på skrivebordet, højreklik i mappen og vælg "Åben i vscode"
