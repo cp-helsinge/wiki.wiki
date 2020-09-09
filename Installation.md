@@ -12,7 +12,7 @@ Under installation vær sikker på at vælge:
 * Disable Path Length
 (for ikke at få fejl ved lange bibilioteks mapper/undermapper)
 
-#### Linux (Debaian):
+### Linux (Debaian):
 I terminal:
 
     sudo apt install python3 python3-pip python3-pygame python3-pyqt5 python3-tk
@@ -26,7 +26,7 @@ Under installation for Husk at sætte flueben ved PATH hvis ikke det allerede er
 
 Genstart computeren pga PATH ændring
 
-#### Linux (Debaian):
+### Linux (Debian):
 I terminal:
 
     sudo apt install git
@@ -38,7 +38,7 @@ Hent og installer vscode fra: https://aka.ms/win32-x64-user-stable
 
 Genstart computeren endnu engang efter installattionen.
 
-#### Linux (Debaian)
+### Linux (Debian)
 Installer visual studio code, fra software installer
 
 Start visual studio code
@@ -53,11 +53,17 @@ Luk VSC og genstart den.
 
 
 ### Tjek systemvariabler, tilføj også script i roaming.
+##### OBS. Efter seneste opdatering er python installeret (genvej til Windows Store) skal disables første.
+
+Tjek i commandoprompt (Start->Kør "cmd.exe") where python
+Hvis den viser at det er i et underbibliotek kaldet "WindowsApps" skal den disables:
+Start->Apps og Funktioner ->Vælg: "Aliasser for appkørsel" -> Slå python.exe og python3.exe fra
+
 
 * Win key->Skriv "varia" og vælg "Redigere Systemvariabler"->Klik på "Miljøvariabler" 
 kontroller PATH og indsæt "
-* * C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python37\
-* * C:\Users\Henrik H. Jensen\AppData\Local\Programs\Python\Python37\Scripts
+* * C:\Users\BRUGERNAVN\AppData\Local\Programs\Python\Python37\
+* * C:\Users\BRUGERNAVN\AppData\Local\Programs\Python\Python37\Scripts
 
 * Indsæt herefter ny:  (UDSKIFT BRUGERNAVN Med dit eget :+1: )
 * * C:\Users\BRUGERNAVN\AppData\Roaming\Programs\Python\Python37\
@@ -67,21 +73,26 @@ Genstart computeren endnu engang
 _(der er en nemmere måde, men den har jeg ikke pt :-) )_
 
 
+
 ### VSCode opsætning
 
 Åben VSCode og lad den starte op..
 Gå til "Marketplace" og installer Python Tilføjelsen.
 
 I terminal vinduet skrives følgende kommando:
-* ”pip3 install pygame PyQt5 PyQtWebEngine requests”
+* ”pip3 install pygame PyQt5 PyQtWebEngine requests config --user”
+* "python -m pip install --update pip --user"
+
 
 ### Arbejdsmappe
-Lav en ny mappe på skrivebord kaldet ”py”
+Lav en ny mappe på skrivebord kaldet ”CP-Helsinge”
 (højreklik → ny → mappe)
 
-I VSCode, åben mappen "py"
+I VSCode, åben mappen "CP-Helsinge"
 Åben et terminal vindue, [terminal] -> [new termianl]
 Skriv: 
 
+    
+    git clone https://github.com/cp-helsinge/CP-Helsinge.git
     git clone https://github.com/cp-helsinge/2020-2.git
     git clone https://github.com/cp-helsinge/2020-2-game.git
