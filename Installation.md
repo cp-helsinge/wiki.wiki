@@ -3,8 +3,10 @@
 ***
 # Python
 ### Windows:
-Hent Python3 (3.7!) fra: [www.python.org](https://www.python.org/ftp/python/3.7.6/python-3.7.6-amd64.exe)
-Version 3.7.6 - 64-bit 
+Hent Python3 (3.8) fra: [www.python.org](https://www.python.org)
+[Version 3.8.6 - 64-bit] (https://www.python.org/ftp/python/3.8.6/python-3.8.6rc1-amd64.exe)
+[Version 3.8.6 - 32-bit] (https://www.python.org/ftp/python/3.8.6/python-3.8.6rc1.exe)
+
 
 Under installation vær sikker på at vælge: 
 * Add Python to PATH
@@ -20,7 +22,9 @@ I terminal:
 
 # Git
 ### Windows:
-Download Git fra: [https://git-scm.com/download/win](https://github.com/git-for-windows/git/releases/download/v2.25.0.windows.1/Git-2.25.0-64-bit.exe) 
+Download Git fra: [https://git-scm.com](https://git-scm.com)
+[Version 2.28.0 64-bit](https://github.com/git-for-windows/git/releases/download/v2.28.0.windows.1/Git-2.28.0-64-bit.exe) 
+[Version 2.28.0 32-bit](https://github.com/git-for-windows/git/releases/download/v2.28.0.windows.1/Git-2.28.0-32-bit.exe)
 
 Under installation for Husk at sætte flueben ved PATH hvis ikke det allerede er det.
 
@@ -33,7 +37,7 @@ I terminal:
 
 # VSCode
 ### Windows:
-Hent og installer vscode fra: https://aka.ms/win32-x64-user-stable
+Hent og installer vscode fra: [64-bit](https://aka.ms/win32-x64-user-stable) [32-bit](https://aka.ms/win32-user-stable)
 * Vælg alle flueben under installationen. (åben fra bibliotek m.m.)
 
 Genstart computeren endnu engang efter installattionen.
@@ -82,7 +86,7 @@ Gå til "Marketplace" og installer Python Tilføjelsen.
 I terminal vinduet skrives følgende kommando:
    
     pip3 install pygame PyQt5 PyQtWebEngine requests config --user
-    python -m pip install --update pip --user
+    python -m pip install -upgrade pip --user
 
 
 ### Arbejdsmappe
