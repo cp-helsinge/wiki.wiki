@@ -83,5 +83,5 @@ I VSCode, åben mappen "py"
 Åben et terminal vindue, [terminal] -> [new termianl]
 Skriv: 
 
-    git clone https://github.com/cp-helsinge/2020-2.git"
-    git clone https://github.com/cp-helsinge/2020-2-game.git"
+    git clone https://github.com/cp-helsinge/2020-2.git
+    git clone https://github.com/cp-helsinge/2020-2-game.git
