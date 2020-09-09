@@ -15,7 +15,7 @@ Under installation vær sikker på at vælge:
 #### Linux (Debaian):
 I terminal:
 
-    sudo apt install python3 python3-pip python3-pygame
+    sudo apt install python3 python3-pip python3-pygame python3-pyqt5 python3-tk
 
 # Git
 ### Windows:
@@ -38,11 +38,9 @@ Hent og installer vscode fra: https://aka.ms/win32-x64-user-stable
 Genstart computeren endnu engang efter installattionen.
 
 #### Linux (Debaian)
-Installer visual studio code, med software installer
-Start vsc
-[ctrl] + P + ext install ms-python.python
-
-
+Installer visual studio code, fra software installer
+Start visual studio code
+tryk [ctrl] + P og indsæt teksten:  ext install ms-python.python
 
 
 
