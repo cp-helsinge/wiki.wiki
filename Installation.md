@@ -80,8 +80,9 @@ _(der er en nemmere måde, men den har jeg ikke pt :-) )_
 Gå til "Marketplace" og installer Python Tilføjelsen.
 
 I terminal vinduet skrives følgende kommando:
-* ”pip3 install pygame PyQt5 PyQtWebEngine requests config --user”
-* "python -m pip install --update pip --user"
+   
+    pip3 install pygame PyQt5 PyQtWebEngine requests config --user
+    python -m pip install --update pip --user
 
 
 ### Arbejdsmappe
@@ -96,3 +97,12 @@ Skriv:
     git clone https://github.com/cp-helsinge/CP-Helsinge.git
     git clone https://github.com/cp-helsinge/2020-2.git
     git clone https://github.com/cp-helsinge/2020-2-game.git
+
+
+
+### Git opsætning
+Fra Commandoline/eller terminal i vscode
+    
+    git config --global user.email "din@email.her"
+    git config --global user.name "dit_git_navn"
+    git config --global user.password "dit_password"
