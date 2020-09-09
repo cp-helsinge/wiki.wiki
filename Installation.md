@@ -84,6 +84,4 @@ I VSCode, åben mappen "py"
 Skriv: 
 
     git clone https://github.com/cp-helsinge/2020-2.git"
-    git clone https://github.com/cp-helsinge/2020-2-2.git"
-
-Luk vinduet, åben mappen på skrivebordet, højreklik i mappen og vælg "Åben i vscode"
+    git clone https://github.com/cp-helsinge/2020-2-game.git"
