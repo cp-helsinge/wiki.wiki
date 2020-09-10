@@ -14,14 +14,29 @@ Under installation vær sikker på at vælge:
 * Disable Path Length
 (for ikke at få fejl ved lange bibilioteks mapper/undermapper)
 
-// resets
-s { text-decoration:none; } //strike-through
-em { font-style: normal; font-weight: bold; } //italic emphasis
+<font color='red'>test blue color font</font>
+$\color{color-code}{your-text-here}$
+**My Bold Text, in red color.**{: style="color: red; opacity: 0.80;" }
 
 
-// colors
-s { color: green }
-em { color: blue } 
+
+
+<!-- begin snippet: js hide: false console: true babel: null -->
+
+<!-- language: lang-css -->
+
+    a[href='red'] {
+        color: red;
+        pointer-events: none;
+        cursor: default;
+        text-decoration: none;
+    }
+
+<!-- language: lang-html -->
+
+    <a href="red">Look, ma! Red!</a>
+
+<!-- end snippet -->
 
 ### Linux (Debaian):
 I terminal:
