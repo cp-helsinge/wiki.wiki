@@ -14,21 +14,6 @@ Under installation vær sikker på at vælge:
 * Disable Path Length
 (for ikke at få fejl ved lange bibilioteks mapper/undermapper)
 
-<font color='red'>test blue color font</font>
-$\color{color-code}{your-text-here}$
-**My Bold Text, in red color.**{: style="color: red; opacity: 0.80;" }
-
-a[href='red'] {
-   color: red;
-   pointer-events: none;
-   cursor: default;
-   text-decoration: none;
-}
-[rød](f)
-
-
-
-
 
 ### Linux (Debaian):
 I terminal:
