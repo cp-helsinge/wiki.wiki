@@ -42,21 +42,8 @@ Hent og installer vscode fra: [64-bit](https://aka.ms/win32-x64-user-stable) [32
 
 Genstart computeren endnu engang efter installattionen.
 
-### Linux (Debian)
-Installer visual studio code, fra software installer
-
-Start visual studio code
-
-tryk [ctrl] + P og indsæt teksten:  ext install ms-python.python
-
-Luk VSC og genstart den.
-
-
-
-***
-
-
 ### Tjek systemvariabler, tilføj også script i roaming.
+
 ##### OBS. Efter seneste opdatering er python installeret (genvej til Windows Store) skal disables første.
 
 Tjek i commandoprompt (Start->Kør "cmd.exe") where python
@@ -76,10 +63,7 @@ kontroller PATH og indsæt "
 Genstart computeren endnu engang 
 _(der er en nemmere måde, men den har jeg ikke pt :-) )_
 
-
-
 ### VSCode opsætning
-
 Åben VSCode og lad den starte op..
 Gå til "Marketplace" og installer Python Tilføjelsen.
 
@@ -88,8 +72,18 @@ I terminal vinduet skrives følgende kommando:
     pip3 install pygame PyQt5 PyQtWebEngine requests config --user
     python -m pip install -upgrade pip --user
 
+### Linux (Debian)
+Installer visual studio code, fra software installer
 
-### Arbejdsmappe
+Start visual studio code
+
+tryk [ctrl] + P og indsæt teksten:  ext install ms-python.python
+
+Luk VSC og genstart den.
+
+
+
+# Arbejdsmappe
 Lav en ny mappe på skrivebord kaldet ”CP-Helsinge”
 (højreklik → ny → mappe)
 
@@ -104,9 +98,11 @@ Skriv:
 
 
 
-### Git opsætning
+# Git opsætning
 Fra Commandoline/eller terminal i vscode
     
     git config --global user.email "din@email.her"
     git config --global user.name "dit_git_navn"
     git config --global user.password "dit_password"
+
+
