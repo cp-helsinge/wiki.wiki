@@ -14,7 +14,15 @@ Under installation vær sikker på at vælge:
 * Disable Path Length
 (for ikke at få fejl ved lange bibilioteks mapper/undermapper)
 
-^[, \33, &#27; 
+// resets
+s { text-decoration:none; } //strike-through
+em { font-style: normal; font-weight: bold; } //italic emphasis
+
+
+// colors
+s { color: green }
+em { color: blue } 
+
 ### Linux (Debaian):
 I terminal:
 
