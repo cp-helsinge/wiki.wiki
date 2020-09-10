@@ -14,6 +14,7 @@ Under installation vær sikker på at vælge:
 * Disable Path Length
 (for ikke at få fejl ved lange bibilioteks mapper/undermapper)
 
+<span style="color:blue">some *This is Blue italic.* text</span>
 ### Linux (Debaian):
 I terminal:
 
