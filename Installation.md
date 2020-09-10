@@ -18,25 +18,17 @@ Under installation vær sikker på at vælge:
 $\color{color-code}{your-text-here}$
 **My Bold Text, in red color.**{: style="color: red; opacity: 0.80;" }
 
+a[href='red'] {
+   color: red;
+   pointer-events: none;
+   cursor: default;
+   text-decoration: none;
+}
+[rød](f)
 
 
 
-<!-- begin snippet: js hide: false console: true babel: null -->
 
-<!-- language: lang-css -->
-
-    a[href='red'] {
-        color: red;
-        pointer-events: none;
-        cursor: default;
-        text-decoration: none;
-    }
-
-<!-- language: lang-html -->
-
-    <a href="red">Look, ma! Red!</a>
-
-<!-- end snippet -->
 
 ### Linux (Debaian):
 I terminal:
