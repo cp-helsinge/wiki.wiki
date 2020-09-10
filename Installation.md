@@ -20,6 +20,8 @@ I terminal:
     sudo apt install python3 python3-pip python3-pygame python3-pyqt5 python3-tk
     pip3 install screeninfo
 
+(Pakker der kræver binære biblioteker, installeres med *apt*)
+
 # Git
 ### Windows:
 Download Git fra: [https://git-scm.com](https://git-scm.com)
