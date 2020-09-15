@@ -73,7 +73,7 @@ Gå til "Marketplace" og installer Python Tilføjelsen.
 I terminal vinduet skrives følgende kommando:
    
     pip3 install pygame PyQt5 PyQtWebEngine requests config --user
-    python -m pip install -upgrade pip --user
+    python -m pip install --upgrade pip --user
 
 ### Linux (Debian)
 Installer visual studio code, fra software installer
@@ -95,7 +95,6 @@ I VSCode, åben mappen "CP-Helsinge"
 Skriv: 
 
     
-    git clone https://github.com/cp-helsinge/CP-Helsinge.git
     git clone https://github.com/cp-helsinge/2020-2.git
     git clone https://github.com/cp-helsinge/2020-2-game.git
 
@@ -107,5 +106,4 @@ Fra Commandoline/eller terminal i vscode
     git config --global user.email "din@email.her"
     git config --global user.name "dit_git_navn"
     git config --global user.password "dit_password"
-
 
