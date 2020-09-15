@@ -4,8 +4,10 @@
 # Python
 ### Windows:
 Hent Python3 (3.8) fra: [www.python.org](https://www.python.org)
-[Version 3.8.6 - 64-bit] (https://www.python.org/ftp/python/3.8.6/python-3.8.6rc1-amd64.exe)
-[Version 3.8.6 - 32-bit] (https://www.python.org/ftp/python/3.8.6/python-3.8.6rc1.exe)
+
+[Version 3.8.6 - 64-bit](https://www.python.org/ftp/python/3.8.6/python-3.8.6rc1-amd64.exe)
+
+[Version 3.8.6 - 32-bit](https://www.python.org/ftp/python/3.8.6/python-3.8.6rc1.exe)
 
 
 Under installation vær sikker på at vælge: 
@@ -23,6 +25,14 @@ I terminal:
 
 (Pakker der kræver binære biblioteker, installeres med **apt**. Rene python pakker installeres med **pip3**)
 
+# VSCode
+### Windows:
+Hent og installer vscode fra: [64-bit](https://aka.ms/win32-x64-user-stable) [32-bit](https://aka.ms/win32-user-stable)
+* Vælg alle flueben under installationen. (åben fra bibliotek m.m.)
+
+Genstart computeren endnu engang efter installattionen.
+
+
 # Git
 ### Windows:
 Download Git fra: [https://git-scm.com](https://git-scm.com)
@@ -38,37 +48,36 @@ I terminal:
 
     sudo apt install git
 
-# VSCode
-### Windows:
-Hent og installer vscode fra: [64-bit](https://aka.ms/win32-x64-user-stable) [32-bit](https://aka.ms/win32-user-stable)
-* Vælg alle flueben under installationen. (åben fra bibliotek m.m.)
 
-Genstart computeren endnu engang efter installattionen.
-
-### Tjek systemvariabler, tilføj også script i roaming.
+## Tjek systemvariabler, tilføj også script i roaming.
 
 ##### OBS. Efter seneste opdatering er python installeret (genvej til Windows Store) skal disables første.
 
 Tjek i commandoprompt (Start->Kør "cmd.exe") where python
+
 Hvis den viser at det er i et underbibliotek kaldet "WindowsApps" skal den disables:
+
+Eller hvis der skrives "python" i komandoprompten og windows store åbner.
+
 Start->Apps og Funktioner ->Vælg: "Aliasser for appkørsel" -> Slå python.exe og python3.exe fra
 
 
 * Win key->Skriv "varia" og vælg "Redigere Systemvariabler"->Klik på "Miljøvariabler" 
 kontroller PATH og indsæt "
-* * C:\Users\BRUGERNAVN\AppData\Local\Programs\Python\Python37\
-* * C:\Users\BRUGERNAVN\AppData\Local\Programs\Python\Python37\Scripts
+* * C:\Users\BRUGERNAVN\AppData\Local\Programs\Python\Python38\
+* * C:\Users\BRUGERNAVN\AppData\Local\Programs\Python\Python38\Scripts
 
 * Indsæt herefter ny:  (UDSKIFT BRUGERNAVN Med dit eget :+1: )
-* * C:\Users\BRUGERNAVN\AppData\Roaming\Programs\Python\Python37\
-* * C:\Users\BRUGERNAVN\AppData\Roaming\Programs\Python\Python37\Scripts
+* * C:\Users\BRUGERNAVN\AppData\Roaming\Programs\Python\Python38\
+* * C:\Users\BRUGERNAVN\AppData\Roaming\Programs\Python\Python38\Scripts
 
 Genstart computeren endnu engang 
 _(der er en nemmere måde, men den har jeg ikke pt :-) )_
 
-### VSCode opsætning
+## VSCode opsætning
 Åben VSCode og lad den starte op..
-Gå til "Marketplace" og installer Python Tilføjelsen.
+
+Gå til "Marketplace" og installer Python Tilføjelsen. (Hvis ikke den spørger selv under opstart)
 
 I terminal vinduet skrives følgende kommando:
    
@@ -91,7 +100,9 @@ Lav en ny mappe på skrivebord kaldet ”CP-Helsinge”
 (højreklik → ny → mappe)
 
 I VSCode, åben mappen "CP-Helsinge"
+
 Åben et terminal vindue, [terminal] -> [new termianl]
+
 Skriv: 
 
     
