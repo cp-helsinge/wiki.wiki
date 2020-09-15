@@ -24,7 +24,7 @@ I terminal:
     pip3 install screeninfo
 
 (Pakker der kræver binære biblioteker, installeres med **apt**. Rene python pakker installeres med **pip3**)
-
+***
 # VSCode
 ### Windows:
 Hent og installer vscode fra: [64-bit](https://aka.ms/win32-x64-user-stable) [32-bit](https://aka.ms/win32-user-stable)
@@ -32,7 +32,7 @@ Hent og installer vscode fra: [64-bit](https://aka.ms/win32-x64-user-stable) [32
 
 Genstart computeren endnu engang efter installattionen.
 
-
+***
 # Git
 ### Windows:
 Download Git fra: [https://git-scm.com](https://git-scm.com)
@@ -48,7 +48,7 @@ I terminal:
 
     sudo apt install git
 
-
+***
 ## Tjek systemvariabler, tilføj også script i roaming.
 
 ##### OBS. Efter seneste opdatering er python installeret (genvej til Windows Store) skal disables første.
@@ -73,7 +73,7 @@ kontroller PATH og indsæt "
 
 Genstart computeren endnu engang 
 _(der er en nemmere måde, men den har jeg ikke pt :-) )_
-
+***
 ## VSCode opsætning
 Åben VSCode og lad den starte op..
 
@@ -94,8 +94,8 @@ tryk [ctrl] + P og indsæt teksten:  ext install ms-python.python
 Luk VSC og genstart den.
 
 
-
-# Arbejdsmappe
+***
+## Arbejdsmappe
 Lav en ny mappe på skrivebord kaldet ”CP-Helsinge”
 (højreklik → ny → mappe)
 
@@ -110,8 +110,8 @@ Skriv:
     git clone https://github.com/cp-helsinge/2020-2-game.git
 
 
-
-# Git opsætning
+***
+## Git opsætning
 Fra Commandoline/eller terminal i vscode
     
     git config --global user.email "din@email.her"
