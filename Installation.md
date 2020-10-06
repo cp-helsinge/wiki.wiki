@@ -81,7 +81,7 @@ Gå til "Marketplace" og installer Python Tilføjelsen. (Hvis ikke den spørger 
 
 I terminal vinduet skrives følgende kommando:
    
-    pip3 install pygame PyQt5 PyQtWebEngine requests config --user
+    pip3 install pygame PyQt5 PyQtWebEngine requests config screeninfo --user
     python -m pip install --upgrade pip --user
 
 ### Linux (Debian)
