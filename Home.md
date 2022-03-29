@@ -1,7 +1,5 @@
 # Coding pirate Helsinge
 
-Discord:
-https://discord.gg/fQS2deXe
 
 [[dokumentation]] for game-Frame
 
